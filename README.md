@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.png" alt="Gamey the Elder, liberator of lost games: a woodcut-style elder holding a game controller. Ports and demakes for NES, SNES, N64 and web." width="100%">
+<img src="banner-etching.png" alt="Gamey the Elder, liberator of lost games: a woodcut-style elder holding a game controller. Ports and demakes for NES, SNES, N64 and web." width="100%">
 
 </div>
 
