@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="banner.png" alt="Gamey the Elder, liberator of lost games: a woodcut-style elder holding a game controller. Ports and demakes for NES, SNES, N64 and the web." width="100%">
+<img src="banner.png" alt="Gamey the Elder, liberator of lost games: a woodcut-style elder holding a game controller. Ports and demakes for NES, SNES, N64 and web." width="100%">
 
 </div>
 
-Some games only ever lived on one device, and when that device died, so did they. I rescue games that are at risk of being lost, especially the forgotten mobile games of the early 2000s, and give them new homes on the NES, SNES, N64 and the web. Like Pliny's *Natural History*, the work comes out in numbered books. Each drop is one book.
+Some games only ever lived on one device, and when that device died, so did they. I rescue games that are at risk of being lost, especially the forgotten mobile games of the early 2000s, and give them new homes on the NES, SNES, N64 and web. Like Pliny's *Natural History*, the work comes out in numbered books. Each drop is one book.
 
 ### Books
 
